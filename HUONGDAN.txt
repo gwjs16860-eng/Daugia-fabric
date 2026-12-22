@@ -1,0 +1,11 @@
+CÁCH TẠO FILE .JAR (không cần máy mạnh)
+1. Tạo repository mới trên github.com, tải TOÀN BỘ nội dung thư mục này lên (cả thư mục .github).
+2. Vào tab Actions, chờ "build" chạy xong, tải mục DauGia ở cuối trang.
+3. Giải nén, lấy DauGia-1.0.0.jar (không lấy file -sources) bỏ vào thư mục mods.
+   Cần Fabric Loader và Fabric API cho 1.21.11.
+Trên máy tính có JDK 21 và Gradle 9.5: chạy "gradle build", file nằm ở build/libs.
+
+CÁCH DÙNG
+Gõ /daugia để mở bảng. Người chơi chuyển tiền cho bạn để đặt giá.
+Trả giá trong 10 giây cuối thì còn lại đủ 10 giây. Hoàn tiền người thua bằng tay.
+Thông báo chỉ hiện cho bạn, mod không tự chat.
